@@ -2,7 +2,7 @@
 <component type="desktop-application">
     <id>com.axosoft.GitKraken</id>
     <metadata_license>CC0-1.0</metadata_license>
-    <project_license>LicenseRef-proprietary</project_license>
+    <project_license>LicenseRef-proprietary=https://www.gitkraken.com/eula</project_license>
     <name>GitKraken</name>
     <summary>For repo management, in-app code editing &amp; issue tracking</summary>
 
