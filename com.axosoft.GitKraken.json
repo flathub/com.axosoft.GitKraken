@@ -70,8 +70,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/ImageMagick/ImageMagick/archive/7.1.2-36.tar.gz",
-                    "sha256": "5ba807e38a6bcb7c3c96a166485e270c5017aaa6b166f0440dc4b2badf6e6167",
+                    "url": "https://github.com/ImageMagick/ImageMagick/archive/7.1.2-37.tar.gz",
+                    "sha256": "197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1372,
@@ -158,8 +158,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://salsa.debian.org/rousseau/PCSC/-/archive/2.5.4/PCSC-2.5.4.tar.bz2",
-                    "sha256": "bc42a45496099c503a9a8819bd294c51b570a0c922b3df55716c789bd8d98ead",
+                    "url": "https://salsa.debian.org/rousseau/PCSC/-/archive/2.5.5/PCSC-2.5.5.tar.bz2",
+                    "sha256": "b630c819f2e924b169c1485dab037092b7d2d99632ffc03989e6abc11f3541ad",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 2611,
