@@ -104,8 +104,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.3-final.tar.gz",
-                    "sha256": "4b1d2f8317e17a5848c62a1af460e00cdd6e8ef0fe267f6e6d1a4bc73a0e416d",
+                    "url": "https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.4-final.tar.gz",
+                    "sha256": "f48b5ca2dd6546c4feded574c960157d044e5f9f2cdddc9e4a773e24764c6c11",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 13287,
