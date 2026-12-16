@@ -104,8 +104,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.3-final.tar.gz",
-                    "sha256": "4b1d2f8317e17a5848c62a1af460e00cdd6e8ef0fe267f6e6d1a4bc73a0e416d",
+                    "url": "https://github.com/krb5/krb5/archive/refs/tags/krb5-1.22.4-final.tar.gz",
+                    "sha256": "f48b5ca2dd6546c4feded574c960157d044e5f9f2cdddc9e4a773e24764c6c11",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 13287,
@@ -238,8 +238,8 @@
                         "x86_64"
                     ],
                     "dest-filename": "gitkraken.deb",
-                    "url": "https://api.gitkraken.dev/releases/production/linux/x64/12.7.1/gitkraken-amd64.deb",
-                    "sha256": "dba018947cb2595c73f45c84a48a40ac5130d0692277dd66fadda2c647e95b7e",
+                    "url": "https://api.gitkraken.dev/releases/production/linux/x64/12.8.0/gitkraken-amd64.deb",
+                    "sha256": "ff67f1afa490e2c02b98f3687f0554bb7be3b64fb4a3b9cd68288b2c66bf802a",
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://help.gitkraken.com/gitkraken-desktop/current/",
@@ -253,8 +253,8 @@
                         "aarch64"
                     ],
                     "dest-filename": "gitkraken.deb",
-                    "url": "https://api.gitkraken.dev/releases/production/linux/arm64/12.7.1/gitkraken-aarch64.deb",
-                    "sha256": "795023ac2c4f3ee830481bd3d870972a70bedff6bbb1019aede179ea469b416c",
+                    "url": "https://api.gitkraken.dev/releases/production/linux/arm64/12.8.0/gitkraken-aarch64.deb",
+                    "sha256": "ffab4a8410cad75caedd0c54cef8334bf59c36cbf9a0272de74f6057ecfc5707",
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://help.gitkraken.com/gitkraken-desktop/current/",
@@ -268,9 +268,9 @@
                         "x86_64"
                     ],
                     "filename": "gitkraken.deb",
-                    "url": "https://api.gitkraken.dev/releases/production/linux/x64/12.7.1/gitkraken-amd64.deb",
-                    "sha256": "dba018947cb2595c73f45c84a48a40ac5130d0692277dd66fadda2c647e95b7e",
-                    "size": 147419788,
+                    "url": "https://api.gitkraken.dev/releases/production/linux/x64/12.8.0/gitkraken-amd64.deb",
+                    "sha256": "ff67f1afa490e2c02b98f3687f0554bb7be3b64fb4a3b9cd68288b2c66bf802a",
+                    "size": 154358532,
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://help.gitkraken.com/gitkraken-desktop/current/",
@@ -285,9 +285,9 @@
                         "aarch64"
                     ],
                     "filename": "gitkraken.deb",
-                    "url": "https://api.gitkraken.dev/releases/production/linux/arm64/12.7.1/gitkraken-aarch64.deb",
-                    "sha256": "795023ac2c4f3ee830481bd3d870972a70bedff6bbb1019aede179ea469b416c",
-                    "size": 155172944,
+                    "url": "https://api.gitkraken.dev/releases/production/linux/arm64/12.8.0/gitkraken-aarch64.deb",
+                    "sha256": "ffab4a8410cad75caedd0c54cef8334bf59c36cbf9a0272de74f6057ecfc5707",
+                    "size": 161538912,
                     "x-checker-data": {
                         "type": "html",
                         "url": "https://help.gitkraken.com/gitkraken-desktop/current/",
