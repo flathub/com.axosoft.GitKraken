@@ -158,8 +158,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://salsa.debian.org/rousseau/PCSC/-/archive/2.5.5/PCSC-2.5.5.tar.bz2",
-                    "sha256": "b630c819f2e924b169c1485dab037092b7d2d99632ffc03989e6abc11f3541ad",
+                    "url": "https://salsa.debian.org/rousseau/PCSC/-/archive/2.5.6/PCSC-2.5.6.tar.bz2",
+                    "sha256": "6ec9f24e2b03c3152685eff34e582a66f1281a034cb52690c62e8975a7352d3a",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 2611,
